@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "name": "Journey Of Light",
+  "description": "",
+  "glyph": "📷",
+  "color": "#0071e3",
+  "entry": "src/JourneyOfLight.tsx",
+  "createdAt": "2026-12-27T12:03:26.521Z",
+  "updatedAt": "2026-12-27T12:19:39.096Z"
+}
