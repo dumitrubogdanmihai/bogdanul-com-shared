@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "name": "Shopping List",
+  "description": "",
+  "glyph": "🛒",
+  "color": "#bf5af2",
+  "entry": "src/ShoppingList.tsx",
+  "createdAt": "2026-12-27T17:30:41.924Z",
+  "updatedAt": "2026-12-27T17:30:41.924Z"
+}
