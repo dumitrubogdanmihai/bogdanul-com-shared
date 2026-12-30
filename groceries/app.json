@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "name": "Groceries",
+  "description": "A shared shopping list that stays in sync.",
+  "glyph": "🛒",
+  "color": "#30b158",
+  "entry": "src/Groceries.tsx",
+  "createdAt": "2026-12-30T09:26:21.000Z",
+  "updatedAt": "2026-12-30T11:58:59.000Z",
+  "security": {
+    "profile": "custom",
+    "network": {
+      "github": false,
+      "localFiles": false,
+      "otherSites": "allowlist",
+      "allowlistHosts": [
+        "nos.lol",
+        "relay.primal.net",
+        "relay.damus.io"
+      ]
+    },
+    "capabilities": {
+      "newTabLinks": true,
+      "forms": true,
+      "downloads": false
+    },
+    "services": {
+      "fs": false,
+      "fsWrite": false,
+      "import": true
+    }
+  }
+}
